@@ -21,3 +21,16 @@
 .taizo-dialog-layer.open{pointer-events:auto}
 .taizo-entry-layer .taizo-entry-card{position:relative}
 .taizo-entry-trigger{font-family:inherit}
+
+
+/* Finance editor inside the shared dialog: keep one title and one close control */
+.taizo-dialog-card:has(>.taizo-dialog-fields>.form-panel) .form-panel>.panel-heading{display:none!important}
+.taizo-dialog-card:has(>.taizo-dialog-fields>.form-panel) .taizo-dialog-fields{margin:0!important}
+.taizo-dialog-card:has(>.taizo-dialog-fields>.form-panel) .form-panel{padding:0!important;border:0!important;background:transparent!important}
+.taizo-dialog-card:has(>.taizo-dialog-fields>.form-panel) .finance-form{margin-top:0}
+.taizo-dialog-card:has(>.taizo-dialog-fields>.form-panel) .form-actions{display:flex;gap:10px;justify-content:flex-end;align-items:center}
+.taizo-dialog-card:has(>.taizo-dialog-fields>.form-panel) .form-actions button{min-width:120px}
+@media(max-width:600px){
+ .taizo-dialog-card:has(>.taizo-dialog-fields>.form-panel){padding:22px 16px}
+ .taizo-dialog-card:has(>.taizo-dialog-fields>.form-panel) .form-actions button{flex:1;min-width:0}
+}
