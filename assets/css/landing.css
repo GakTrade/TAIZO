@@ -174,3 +174,44 @@ img,svg{max-width:100%}
 }
 @media(max-width:380px){.topbar{left:7px!important;right:7px!important;padding-inline:8px!important}.brand{font-size:12px!important;letter-spacing:1.5px!important}.brand img{width:26px!important;height:26px!important}.top-actions{gap:3px!important}.top-actions .icon-button{width:29px!important;height:29px!important;min-width:29px!important}.mobile-dock{left:7px!important;right:7px!important;padding:5px!important;gap:2px!important}.mobile-dock a,.mobile-dock button{border-radius:14px!important;font-size:19px!important}.mobile-dock small{font-size:8px!important}}
 body.theme-light .mobile-dock{background:linear-gradient(145deg,rgba(255,255,255,.94),rgba(232,234,239,.94))!important;border-color:#202a3a20!important}body.theme-light .mobile-dock a:first-child:not(.dock-main){background:#202a3a0d!important;color:#202530!important}
+
+
+/* Mobile viewport anchoring: keep the header and dock locked to the screen */
+@media screen and (max-width: 700px) {
+  html {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip !important;
+    overscroll-behavior-x: none;
+  }
+  body {
+    width: 100%;
+    max-width: 100%;
+    margin-inline: 0;
+    overflow-x: clip !important;
+    overscroll-behavior-x: none;
+    position: relative;
+  }
+  .topbar {
+    position: fixed !important;
+    inset-block-start: calc(env(safe-area-inset-top, 0px) + 8px) !important;
+    inset-inline: calc(env(safe-area-inset-left, 0px) + 8px) calc(env(safe-area-inset-right, 0px) + 8px) !important;
+    width: auto !important;
+    max-width: none !important;
+    margin: 0 !important;
+    transform: none !important;
+    direction: rtl !important;
+    touch-action: pan-y;
+  }
+  .mobile-dock {
+    position: fixed !important;
+    inset-block-end: calc(env(safe-area-inset-bottom, 0px) + 8px) !important;
+    inset-inline: calc(env(safe-area-inset-left, 0px) + 8px) calc(env(safe-area-inset-right, 0px) + 8px) !important;
+    width: auto !important;
+    max-width: none !important;
+    margin: 0 !important;
+    transform: none !important;
+    direction: rtl !important;
+    touch-action: pan-y;
+  }
+}
