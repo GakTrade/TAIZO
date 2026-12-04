@@ -215,3 +215,6 @@ body.theme-light .mobile-dock{background:linear-gradient(145deg,rgba(255,255,255
     touch-action: pan-y;
   }
 }
+
+/* Five-item landing dock with the Shop shortcut */
+@media(max-width:700px){.mobile-dock{display:flex!important;gap:3px!important;padding:5px!important;justify-content:space-around!important}.mobile-dock>a,.mobile-dock>button{flex:1 1 0!important;min-width:0!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:2px!important}.mobile-dock .dock-icon{width:23px;height:23px;display:grid;place-items:center;font-size:19px;line-height:1}.mobile-dock small{font-size:8px!important;white-space:nowrap}.mobile-dock .shop-globe-icon{width:24px;height:24px;flex:0 0 24px}.mobile-dock .shop-globe-icon svg{width:17px;height:17px}}
