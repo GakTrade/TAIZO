@@ -15,3 +15,25 @@
  .mobile-dock{bottom:max(9px,env(safe-area-inset-bottom))}
 }
 @media(max-width:360px){.mobile-dock{left:7px;right:7px;padding-inline:3px}.mobile-dock small{font-size:7px}.mobile-dock a{border-radius:14px}}
+
+
+}
+/* iOS-style mobile navigation and topbar alignment */
+@media(max-width:760px){
+ html,body{width:100%;max-width:100%;overflow-x:hidden}
+ .app-shell{width:100%;max-width:100%;padding:10px 10px 120px!important;overflow-x:clip}
+ .main-area{width:100%;max-width:100%;min-width:0;padding-bottom:110px!important}
+ .topbar{width:100%;max-width:100%;min-width:0;height:56px!important;top:max(6px,env(safe-area-inset-top))!important;padding:0 10px!important;border-radius:18px!important;gap:7px;overflow:hidden}
+ .breadcrumb{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:9px}
+ .breadcrumb b{font-size:10px;white-space:nowrap}
+ .top-actions{flex:0 0 auto;gap:5px}
+ .live-clock{display:none}
+ .round-action,.avatar,.mobile-menu{width:32px;height:32px;flex:0 0 32px}
+ .mobile-dock{left:9px!important;right:9px!important;bottom:max(8px,env(safe-area-inset-bottom))!important;width:auto!important;height:70px!important;padding:7px 4px!important;gap:1px!important;border-radius:24px!important;background:linear-gradient(145deg,rgba(42,42,42,.88),rgba(12,12,12,.91))!important;border:1px solid #ffffff27!important;box-shadow:0 14px 44px #000b,inset 0 1px 0 #ffffff22!important;backdrop-filter:blur(34px) saturate(165%)!important;-webkit-backdrop-filter:blur(34px) saturate(165%)!important}
+ .mobile-dock a{flex:1 1 0!important;min-width:0!important;height:54px!important;gap:3px!important;border-radius:16px!important}
+ .mobile-dock .dock-icon{height:24px!important;font-size:20px!important}
+ .mobile-dock small{font-size:8px!important;white-space:nowrap}
+ .mobile-dock a.active{background:linear-gradient(145deg,#ffffff22,#ffffff08)!important;box-shadow:inset 0 1px 0 #ffffff20,0 4px 14px #0006!important}
+ .mobile-dock a.active:before{content:"";position:absolute;top:3px;width:13px;height:2px;border-radius:5px;background:#eee}
+}
+@media(max-width:370px){.mobile-dock{left:6px!important;right:6px!important;padding-inline:2px!important}.mobile-dock small{font-size:7px!important}.mobile-dock a{border-radius:13px!important}}
