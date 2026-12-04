@@ -4,7 +4,6 @@
   const openEntry = () => { window.location.href = 'login.html'; };
   const closeEntry = () => { overlay.classList.remove('open'); overlay.setAttribute('aria-hidden','true'); document.body.style.overflow=''; };
   $('#enterButton').addEventListener('click', openEntry);
-  $('#enterButtonBottom').addEventListener('click', openEntry);
   $('#closeEntry').addEventListener('click', closeEntry);
   $('#understoodButton').addEventListener('click', closeEntry);
   overlay.addEventListener('click', e => { if(e.target === overlay || e.target.classList.contains('entry-backdrop')) closeEntry(); });
