@@ -1,4 +1,4 @@
-const CACHE='taizo-shell-v14';
+const CACHE='taizo-shell-v15';
 const CORE=['./','./index.html','./login.html','./dashboard.html','./finance.html','./tasks.html','./crypto.html','./forex.html','./defi.html','./wallet.html','./assets/css/workspace.css','./assets/css/wallet.css','./assets/css/finance.css','./assets/js/workspace.js','./assets/js/finance.js','./manifest.webmanifest','./assets/css/landing.css','./assets/css/login.css','./assets/css/dashboard.css','./assets/js/landing.js','./assets/js/login.js','./assets/js/dashboard.js','./assets/js/pwa.js','./assets/css/dialogs.css','./assets/js/dialogs.js','./assets/img/taizo-mark.svg','./assets/img/taizo-icon-192.svg','./assets/img/taizo-icon-512.svg','./offline.html'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)));self.skipWaiting();});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key)))));self.clients.claim();});
