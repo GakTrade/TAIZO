@@ -47,3 +47,114 @@ body.theme-light .mobile-dock{background:#ffffffc9;border-color:#0002}
  .toast{bottom:92px}
 }
 @media(prefers-reduced-motion:reduce){.toast{transition:none}}
+
+
+/* Refined light appearance */
+body.theme-light{
+ color-scheme:light;
+ --bg:#f1f2f4;--panel:rgba(255,255,255,.72);--line:rgba(20,25,35,.12);
+ --white:#17191f;--muted:#656b75;--soft:#424852;
+ background:radial-gradient(ellipse at 50% 5%,#fff 0%,#f0f1f4 48%,#e6e8ed 100%);
+ color:#17191f;
+}
+body.theme-light .noise{opacity:.018}
+body.theme-light .ambient-a{background:#aab8d2;opacity:.22}
+body.theme-light .ambient-b{background:#c7ccd8;opacity:.2}
+body.theme-light .glass{
+ background:linear-gradient(145deg,rgba(255,255,255,.88),rgba(255,255,255,.62));
+ border-color:rgba(28,35,48,.10);
+ box-shadow:inset 0 1px 0 #fff,0 18px 55px rgba(37,45,60,.09);
+}
+body.theme-light .topbar{background:rgba(255,255,255,.78)}
+body.theme-light .brand{color:#17191f}
+body.theme-light .top-meta,body.theme-light .eyebrow,
+body.theme-light .secure-note,body.theme-light .scroll-cue,
+body.theme-light .hero-side-note,body.theme-light footer{color:#737985}
+body.theme-light .status-dot,body.theme-light .eyebrow>span{background:#596273;box-shadow:0 0 10px #9ca6b8}
+body.theme-light .icon-button{color:#303642;background:rgba(255,255,255,.72);border-color:#202a3a20}
+body.theme-light .hero:before,body.theme-light .hero-orbit{border-color:#202a3a10}
+body.theme-light .hero h1{color:#17191f}
+body.theme-light .hero h1 em{color:#7a8494}
+body.theme-light .hero-copy,body.theme-light .section-heading p,
+body.theme-light .closing-section p{color:#68707c}
+body.theme-light .logo-halo{background:radial-gradient(circle,#9da9bd30,transparent 68%)}
+body.theme-light .enter-button{background:linear-gradient(135deg,#252b36,#4d5665);color:#fff;border-color:#fff;box-shadow:0 12px 35px #26324722,0 0 0 7px #26324708}
+body.theme-light .button-icon{background:#f7f8fa;color:#202633}
+body.theme-light .dashboard-preview{background:linear-gradient(145deg,#f9fafc,#e2e5eb 55%,#f4f5f7);border-color:#30394a20;box-shadow:0 35px 90px #29354a20,0 0 0 1px #fff}
+body.theme-light .preview-top,body.theme-light .preview-rail,
+body.theme-light .preview-welcome,body.theme-light .preview-card{
+ background:linear-gradient(145deg,#ffffffed,#f5f6f9d9);
+ border-color:#30394a17;color:#202530;
+}
+body.theme-light .preview-brand,body.theme-light .preview-welcome h3,
+body.theme-light .preview-card strong{color:#202530}
+body.theme-light .preview-search{background:#eef0f4;border-color:#dfe2e8;color:#737b88}
+body.theme-light .preview-avatar{background:linear-gradient(135deg,#dce1e9,#929baa);color:#222}
+body.theme-light .preview-rail{color:#737b89}
+body.theme-light .preview-rail .rail-active{background:#252c38;color:#fff;box-shadow:0 6px 20px #202a3a26}
+body.theme-light .preview-welcome small,body.theme-light .preview-card small,
+body.theme-light .preview-card p,body.theme-light .preview-welcome p{color:#737b89}
+body.theme-light .date-chip{border-color:#dfe2e8;color:#7a8290}
+body.theme-light .date-chip b{color:#252c38}
+body.theme-light .card-symbol{background:#e9ecf1;color:#424c5c}
+body.theme-light .mini-bars i{background:linear-gradient(#697587,#aab2bf)}
+body.theme-light .task-lines i,body.theme-light .note-lines i{background:#dce1e8}
+body.theme-light .project-ring{border-color:#d4d9e1;border-top-color:#475365;border-left-color:#8b96a7}
+body.theme-light .feature-strip>div{border-color:#d4d8df}
+body.theme-light .feature-strip b,body.theme-light .feature-strip small{color:#7a8290}
+body.theme-light .closing-mark{background:#fff;border-color:#dfe2e8;box-shadow:0 15px 40px #26324712}
+body.theme-light .closing-section h2{color:#202530}
+body.theme-light .text-enter{color:#252c38;border-color:#8e98a8}
+body.theme-light .mobile-dock{background:rgba(255,255,255,.9);border-color:#202a3a18;box-shadow:0 12px 38px #2632471c}
+body.theme-light .mobile-dock a,body.theme-light .mobile-dock button{color:#596273}
+body.theme-light .mobile-dock .dock-main{background:#252c38;color:#fff;box-shadow:0 5px 18px #202a3a20}
+body.theme-light .toast{background:#fff;color:#202530;border-color:#202a3a18;box-shadow:0 14px 40px #26324720}
+body.theme-light .entry-backdrop{background:#1b2230a6}
+body.theme-light .entry-modal{color:#202530}
+body.theme-light .entry-modal p,body.theme-light .entry-status{color:#68707c}
+body.theme-light .entry-status{border-color:#202a3a18}
+body.theme-light .close-entry{color:#424b59;border-color:#202a3a18;background:#f4f5f7}
+body.theme-light .modal-confirm{background:#252c38;color:#fff}
+
+/* Mobile home page: prevent sideways overflow and keep every section in viewport */
+html,body{width:100%;max-width:100%;overflow-x:clip}
+main,.hero,.preview-section,.closing-section{min-width:0;max-width:100%}
+img,svg{max-width:100%}
+@media(max-width:700px){
+ .topbar{left:10px;right:10px;transform:none;width:auto;max-width:none}
+ .top-actions{flex:0 0 auto;min-width:0}
+ .brand{min-width:0;gap:7px}
+ .hero{width:100%;min-height: min(850px,100svh);min-height:max(690px,100svh);padding:104px 16px 112px}
+ .hero-content{width:100%;max-width:100%;min-width:0}
+ .hero h1{font-size:clamp(31px,9.3vw,43px);overflow-wrap:anywhere}
+ .hero-copy{width:100%;max-width:330px;padding-inline:4px}
+ .hero-orbit{max-width:100vw}
+ .preview-section{width:100%;padding-inline:12px}
+ .dashboard-preview{width:100%;max-width:100%;min-width:0;overflow:hidden}
+ .preview-body{width:100%;min-width:0;grid-template-columns:34px minmax(0,1fr)}
+ .preview-main{min-width:0;width:100%}
+ .preview-grid{width:100%;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .preview-card{min-width:0;overflow:hidden}
+ .preview-welcome{min-width:0;gap:8px}
+ .preview-welcome>div:first-child{min-width:0}
+ .preview-welcome h3{overflow-wrap:anywhere}
+ .date-chip{flex:0 0 auto}
+ .feature-strip,.feature-strip>div{min-width:0}
+ .closing-section{padding-inline:16px}
+ footer{width:100%;min-width:0;justify-content:center;text-align:center}
+}
+@media(max-width:360px){
+ .topbar{padding-inline:9px}
+ .brand{font-size:13px;letter-spacing:2px}
+ .brand img{width:26px;height:26px}
+ .top-actions{gap:4px}
+ .top-actions .icon-button{width:30px;height:30px}
+ .preview-body{grid-template-columns:30px minmax(0,1fr);gap:5px}
+ .preview-rail span{width:25px;height:25px}
+ .preview-card{padding:9px;min-height:150px}
+ .preview-card strong{font-size:14px}
+ .preview-card p{font-size:8px}
+ .preview-welcome{padding:10px}
+ .preview-welcome h3{font-size:15px}
+ .date-chip{padding:5px;font-size:7px}
+}
