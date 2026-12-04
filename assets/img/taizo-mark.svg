@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="TAIZO spiral mark">
+<defs><linearGradient id="w" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".58" stop-color="#eee"/><stop offset="1" stop-color="#aaa"/></linearGradient></defs>
+<circle cx="128" cy="128" r="119" fill="none" stroke="#28282d" stroke-width="15" stroke-dasharray="660 90" transform="rotate(-82 128 128)" stroke-linecap="round"/>
+<path d="M128 128 C111 128 106 111 117 101 C133 87 157 99 161 120 C167 151 139 174 109 165 C72 154 61 111 81 79 C106 39 166 38 199 70 C241 111 229 183 181 216 C126 254 52 224 31 164 C8 97 54 28 120 18 C191 7 249 61 249 128" fill="none" stroke="url(#w)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 0) scale(.88) translate(17.5 17.5)"/>
+</svg>
