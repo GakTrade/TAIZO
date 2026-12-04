@@ -2,7 +2,7 @@
 <html lang="fa" dir="rtl">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#080808"><meta name="description" content="TAIZO — فضای مدیریت شخصی شما">
+  <meta name="theme-color" content="#080808"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="TAIZO"><link rel="apple-touch-icon" href="assets/img/taizo-mark.svg"><link rel="manifest" href="manifest.webmanifest"><meta name="description" content="TAIZO — فضای مدیریت شخصی شما">
   <title>TAIZO — Personal Control</title>
   <link rel="icon" href="assets/img/taizo-mark.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,7 +14,7 @@
   <header class="topbar glass">
     <a class="brand" href="#" aria-label="TAIZO home"><img src="assets/img/taizo-mark.svg" alt=""><span>TAIZO</span></a>
     <div class="top-meta"><span class="status-dot"></span><span>فضای شخصی مدیریت</span></div>
-    <button class="icon-button" id="soundToggle" aria-label="تغییر افکت صدا" title="افکت رابط کاربری"><svg viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6l-5 4H4Z"/><path d="M17 9a5 5 0 0 1 0 6M19.5 6.5a9 9 0 0 1 0 11"/></svg></button>
+    <div class="top-actions"><button class="icon-button" id="themeToggle" aria-label="تغییر تم" title="تغییر تم">◐</button><button class="icon-button" id="notifyToggle" aria-label="فعال‌سازی اعلان‌ها" title="اعلان‌ها">♧</button><button class="icon-button install-button" id="installButton" aria-label="نصب TAIZO" title="نصب TAIZO" hidden>↓</button><button class="icon-button" id="soundToggle" aria-label="تغییر افکت صدا" title="افکت رابط کاربری"><svg viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6l-5 4H4Z"/><path d="M17 9a5 5 0 0 1 0 6M19.5 6.5a9 9 0 0 1 0 11"/></svg></button></div>
   </header>
 
   <main>
@@ -58,6 +58,8 @@
     </section>
     <section class="closing-section reveal"><div class="closing-mark"><img src="assets/img/taizo-mark.svg" alt=""></div><span class="eyebrow">LESS NOISE. MORE CONTROL.</span><h2>فضای خودت را بساز.</h2><p>TAIZO از یک صفحه شروع می‌شود؛ و قدم‌به‌قدم به مرکز کنترل روزمره‌ات تبدیل می‌شود.</p><button class="text-enter" id="enterButtonBottom">ورود به TAIZO <span>↗</span></button></section>
   </main>
+  <nav class="mobile-dock glass" aria-label="ناوبری سریع"><a href="#home" aria-label="خانه">⌂<small>خانه</small></a><a href="#preview" aria-label="امکانات">▦<small>امکانات</small></a><a href="login.html" aria-label="ورود" class="dock-main">↗<small>ورود</small></a><button id="dockInstall" aria-label="نصب برنامه">↓<small>نصب</small></button></nav>
+  <div class="toast" id="appToast" role="status" aria-live="polite"></div>
   <footer><span>© 2026 TAIZO</span><span>BUILT FOR CLARITY</span><span>BLACK / WHITE / GRAPHITE</span></footer>
 
   <div class="entry-overlay" id="entryOverlay" aria-hidden="true">
@@ -70,5 +72,6 @@
       <button class="modal-confirm" id="understoodButton">متوجه شدم</button>
     </section>
   </div>
+  <script src="assets/js/pwa.js" defer></script>
   <script src="assets/js/landing.js" defer></script>
 </body></html>
