@@ -1,4 +1,4 @@
-const CACHE='taizo-shell-v3';
+const CACHE='taizo-shell-v4';
 const CORE=['./','./index.html','./login.html','./dashboard.html','./manifest.webmanifest','./assets/css/landing.css','./assets/css/login.css','./assets/css/dashboard.css','./assets/js/landing.js','./assets/js/login.js','./assets/js/dashboard.js','./assets/js/pwa.js','./assets/img/taizo-mark.svg','./assets/img/taizo-icon-192.svg','./assets/img/taizo-icon-512.svg','./offline.html'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)));self.skipWaiting();});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key)))));self.clients.claim();});
