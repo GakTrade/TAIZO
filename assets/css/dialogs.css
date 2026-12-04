@@ -12,3 +12,12 @@
 .taizo-dialog-close:hover{transform:rotate(90deg);background:#ffffff20}
 @media(prefers-reduced-motion:reduce){.taizo-dialog-layer,.taizo-dialog-card,.taizo-dialog-actions button{transition:none}}
 .taizo-dialog-fields{display:grid;gap:11px;margin:0 0 17px}.taizo-dialog-fields label{display:grid;gap:6px;color:#bdbdbd;font-size:11px}.taizo-dialog-input{width:100%;height:43px;padding:0 12px;border:1px solid #ffffff24;border-radius:13px;background:#ffffff09;color:#fff;font:inherit;outline:none}.taizo-dialog-input:focus{border-color:#ffffff70;box-shadow:0 0 0 3px #ffffff12}.taizo-dialog-card:has(.taizo-dialog-fields) .taizo-dialog-message{margin-bottom:12px}.taizo-entry-trigger{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:0 17px;margin:0 0 12px;border:1px solid #ffffff27;border-radius:15px;background:linear-gradient(145deg,#ffffff18,#ffffff07);color:#eee;font:600 11px inherit;cursor:pointer;box-shadow:0 8px 24px #0004,inset 0 1px #ffffff18;backdrop-filter:blur(16px);transition:.25s}.taizo-entry-trigger:hover{transform:translateY(-3px);border-color:#ffffff55;background:#ffffff20}.taizo-entry-card{max-height:min(88vh,780px);overflow:auto}.taizo-entry-card form{display:grid;gap:10px;margin-top:12px}.taizo-entry-card form button[type=submit]{margin-top:5px}.taizo-entry-card .field,.taizo-entry-card input,.taizo-entry-card textarea,.taizo-entry-card select{max-width:100%}.taizo-entry-card .form-row,.taizo-entry-card .wallet-form,.taizo-entry-card .wallet-tx-form,.taizo-entry-card .finance-form{grid-template-columns:1fr 1fr}.taizo-entry-card .wallet-form button,.taizo-entry-card .form-row button{grid-column:1/-1}@media(max-width:520px){.taizo-entry-card .form-row,.taizo-entry-card .wallet-form,.taizo-entry-card .wallet-tx-form,.taizo-entry-card .finance-form{grid-template-columns:1fr}}
+.taizo-dialog-card{position:relative;max-height:88vh;overflow:auto;isolation:isolate}
+.taizo-dialog-fields:empty{display:none}
+.taizo-dialog-fields:has(>.form-panel){display:block;width:min(760px,calc(100vw - 54px));max-width:100%;margin:0}
+.taizo-dialog-card:has(.form-panel){width:min(820px,100%);padding:24px}
+.taizo-dialog-card .form-panel{width:100%;max-width:100%;margin:0;box-shadow:none}
+.taizo-dialog-layer{pointer-events:none}
+.taizo-dialog-layer.open{pointer-events:auto}
+.taizo-entry-layer .taizo-entry-card{position:relative}
+.taizo-entry-trigger{font-family:inherit}
