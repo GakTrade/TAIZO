@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#090909"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="TAIZO"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/img/taizo-mark.svg"><title>TAIZO — داشبورد شخصی</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/dashboard.css">
+</head>
+<body>
+<div class="ambient ambient-a"></div><div class="ambient ambient-b"></div><div class="grain"></div>
+<div class="app-shell">
+<aside class="sidebar glass" id="sidebar">
+<a class="brand" href="dashboard.html"><img src="assets/img/taizo-mark.svg" alt=""><span>TAIZO</span><small>PERSONAL OS</small></a>
+<div class="side-label">WORKSPACE</div>
+<nav class="side-nav">
+<a class="nav-link active" href="#overview" data-target="overview"><i>⌂</i><span>نمای کلی</span><b>01</b></a>
+<a class="nav-link" href="#tasks" data-target="tasks"><i>☷</i><span>وظایف من</span><b>02</b></a>
+<a class="nav-link" href="#finance" data-target="finance"><i>◈</i><span>مدیریت مالی</span><b>03</b></a>
+<a class="nav-link" href="#notes" data-target="notes"><i>▤</i><span>یادداشت‌ها</span><b>04</b></a>
+<a class="nav-link" href="#focus" data-target="focus"><i>✳</i><span>تمرکز</span><b>05</b></a>
+</nav>
+<div class="sidebar-bottom"><div class="side-status"><span class="pulse"></span><span>سیستم آماده است</span><small>LOCAL MODE</small></div><button class="side-action" id="lockButton"><i>↪</i><span>قفل کردن پنل</span></button></div>
+</aside>
+<main class="main-area" id="overview">
+<header class="topbar glass"><button class="mobile-menu" id="menuButton" aria-label="باز کردن منو">☰</button><div class="breadcrumb"><span>TAIZO</span><i>/</i><b>فضای شخصی</b></div><div class="top-actions"><div class="live-clock"><span class="pulse"></span><span id="clock">--:--</span></div><button class="round-action" id="themeToggle" title="تغییر تم">◐</button><button class="round-action" id="notifyButton" title="اعلان‌ها">♧</button><button class="avatar" aria-label="پروفایل">T</button></div></header>
+<section class="welcome-row">
+<div><div class="eyebrow"><span class="pulse"></span> YOUR PERSONAL CONTROL CENTER</div><h1>خوش برگشتی<span class="period">.</span></h1><p id="todayText">امروز، روز ساختن یک قدم بهتر است.</p></div>
+<div class="welcome-date glass"><span id="dayName">امروز</span><b id="dayNumber">--</b><small id="monthName">TAIZO / 2026</small></div>
+</section>
+<section class="hero-panel glass" id="focus">
+<div class="hero-copy"><span class="eyebrow">A CLEAR MIND STARTS HERE</span><h2>کمتر پراکنده شو.<br><em>بیشتر پیش برو.</em></h2><p>فضای تو برای مدیریت کارها، تصمیم‌ها و مسیر روزانه.</p><button class="primary-btn" id="focusButton">شروع تمرکز <span>↗</span></button></div>
+<div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-logo-wrap"><img src="assets/img/taizo-mark.svg" alt="TAIZO"></div><span class="art-cross cross-a">✳</span><span class="art-cross cross-b">✣</span><span class="art-coordinate">35° 41' / 51° 25'</span></div>
+<div class="hero-index">TAIZO <b>001</b></div>
+</section>
+<section class="stats-grid">
+<article class="stat-card glass"><div class="stat-head"><span>وظایف باز</span><i>☷</i></div><strong id="openTaskCount">۰</strong><small><span class="stat-dot"></span> در جریان امروز</small><div class="stat-line"><i style="width:42%"></i></div></article>
+<article class="stat-card glass"><div class="stat-head"><span>درآمد ثبت‌شده</span><i>↗</i></div><strong id="incomeTotal">۰ <small>تومان</small></strong><small>مجموع ورودی‌های ثبت‌شده</small><div class="stat-line"><i style="width:65%"></i></div></article>
+<article class="stat-card glass"><div class="stat-head"><span>هزینه ثبت‌شده</span><i>↘</i></div><strong id="expenseTotal">۰ <small>تومان</small></strong><small>مجموع خروجی‌های ثبت‌شده</small><div class="stat-line"><i style="width:28%"></i></div></article>
+<article class="stat-card glass stat-highlight"><div class="stat-head"><span>یادداشت‌ها</span><i>✳</i></div><strong id="noteCount">۰</strong><small>ایده‌ها و یادآوری‌های تو</small><div class="stat-line"><i style="width:78%"></i></div></article>
+</section>
+<div class="section-title"><div><span class="eyebrow">DAILY FLOW</span><h2>جریان روزانه</h2></div><span class="section-meta">YOUR SPACE · YOUR PACE</span></div>
+<section class="content-grid">
+<article class="panel glass tasks-panel" id="tasks"><div class="panel-heading"><div><span class="panel-kicker">01 / PRIORITIES</span><h3>وظایف من</h3></div><button class="icon-more" id="addTaskOpen" aria-label="افزودن وظیفه">＋</button></div><form class="inline-form" id="taskForm"><input id="taskInput" maxlength="100" placeholder="یک کار جدید بنویس..." autocomplete="off"><button type="submit">افزودن</button></form><div class="task-list" id="taskList"><div class="empty-state">هنوز کاری ثبت نکردی. اولین قدم رو اضافه کن.</div></div><div class="panel-foot"><span>CHECKLIST / TODAY</span><span id="taskProgress">۰ انجام‌شده</span></div></article>
+<article class="panel glass finance-panel" id="finance"><div class="panel-heading"><div><span class="panel-kicker">02 / MONEY FLOW</span><h3>مدیریت مالی</h3></div><span class="finance-mark">◈</span></div><div class="finance-balance"><small>تراز ثبت‌شده</small><strong id="balanceTotal">۰ <small>تومان</small></strong><span>بر اساس تراکنش‌هایی که اینجا وارد می‌کنی</span></div><div class="finance-actions"><button class="income-btn" data-kind="income">＋ درآمد</button><button class="expense-btn" data-kind="expense">− هزینه</button></div><div class="transaction-list" id="transactionList"><div class="empty-state">هنوز تراکنشی ثبت نشده.</div></div><div class="panel-foot"><span>RECENT ACTIVITY</span><a href="#finance" id="showFinance">مشاهده موارد</a></div></article>
+<article class="panel glass notes-panel" id="notes"><div class="panel-heading"><div><span class="panel-kicker">03 / QUICK THOUGHTS</span><h3>یادداشت‌های سریع</h3></div><span class="note-spark">✳</span></div><form class="note-form" id="noteForm"><textarea id="noteInput" maxlength="280" rows="2" placeholder="چیزی هست که نمی‌خوای فراموش کنی؟"></textarea><button type="submit">ذخیره یادداشت <span>↗</span></button></form><div class="notes-list" id="notesList"><div class="empty-state">ایده‌ها و نکته‌های مهمت رو اینجا نگه دار.</div></div><div class="panel-foot"><span>PRIVATE MEMOS</span><span>LOCAL STORAGE</span></div></article>
+<article class="panel glass rhythm-panel"><div class="panel-heading"><div><span class="panel-kicker">04 / YOUR RHYTHM</span><h3>ریتم امروز</h3></div><span class="rhythm-icon">◷</span></div><div class="rhythm-visual"><div class="progress-ring"><div><strong id="completionRate">۰٪</strong><small>پیشرفت وظایف</small></div></div><div class="rhythm-legend"><span><i></i> انجام‌شده <b id="doneCount">۰</b></span><span><i></i> باقی‌مانده <b id="remainingCount">۰</b></span></div></div><div class="quote-line">«قدم‌های کوچک، مسیرهای بزرگ می‌سازند.»</div><div class="panel-foot"><span>DAILY CONSISTENCY</span><span>TAIZO / 01</span></div></article>
+</section>
+<footer class="dashboard-footer"><span>© TAIZO PERSONAL OS</span><span>DESIGNED FOR CLARITY <b>✳</b></span><span>LOCAL DATA · YOUR CONTROL</span></footer>
+</main>
+</div>
+<nav class="mobile-dock glass"><a class="active" href="#overview">⌂<small>خانه</small></a><a href="#tasks">☷<small>وظایف</small></a><a href="#finance">◈<small>مالی</small></a><a href="#notes">▤<small>یادداشت</small></a><button id="mobileLock">↪<small>قفل</small></button></nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-backdrop" id="transactionModal" aria-hidden="true"><form class="modal glass" id="transactionForm"><button type="button" class="modal-close" data-close>×</button><span class="eyebrow">MONEY FLOW / NEW ENTRY</span><h3 id="transactionTitle">ثبت تراکنش</h3><label>عنوان<input id="transactionName" maxlength="70" required placeholder="مثلاً خرید روزانه"></label><label>مبلغ به تومان<input id="transactionAmount" type="number" min="1" step="1" required placeholder="مبلغ"></label><button class="primary-btn" type="submit">ثبت اطلاعات <span>↗</span></button></form></div>
+<script src="assets/js/pwa.js" defer></script><script src="assets/js/dashboard.js" defer></script>
+</body></html>
