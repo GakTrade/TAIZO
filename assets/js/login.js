@@ -1,0 +1,7 @@
+(() => {
+ const $=s=>document.querySelector(s), form=$('#loginForm'), pass=$('#password'), msg=$('#formMessage'), toggle=$('#togglePassword'), caps=$('#capsWarning');
+ toggle.addEventListener('click',()=>{const show=pass.type==='password';pass.type=show?'text':'password';toggle.setAttribute('aria-label',show?'مخفی‌کردن رمز عبور':'نمایش رمز عبور');});
+ pass.addEventListener('keyup',e=>{caps.classList.toggle('show',e.getModifierState&&e.getModifierState('CapsLock'));});
+ form.addEventListener('submit',e=>{e.preventDefault();const identity=$('#identity').value.trim(),password=pass.value;if(!identity||!password){msg.textContent='لطفاً شناسه و رمز عبور را کامل وارد کن.';msg.className='form-message error';(!identity?$('#identity'):pass).focus();return;}msg.textContent='فرم آماده است؛ برای ورود واقعی باید سرویس احراز هویت امن سمت بک‌اند متصل شود.';msg.className='form-message error';});
+ const card=$('#loginCard');if(card&&matchMedia('(pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion: reduce)').matches){card.addEventListener('pointermove',e=>{const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;card.style.transform='rotateY('+(x*3)+'deg) rotateX('+(-y*3)+'deg)';});card.addEventListener('pointerleave',()=>card.style.transform='');}
+})();
