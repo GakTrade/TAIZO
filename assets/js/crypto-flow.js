@@ -12,7 +12,7 @@ const snapshot=await window.TAIZOMarketProxy.flow(tf),rows=snapshot?.items||[];
 data=rows.map(x=>{const a=A.find(z=>z[0]===x.symbol);if(!a)return null;return{symbol:x.symbol,ticker:a[1],name:a[2],network:a[3],category:a[4],buy:Number(x.takerBuyUSDT)||0,sell:Number(x.takerSellUSDT)||0,volume:Number(x.quoteVolumeUSDT)||0,momentum:0,trades:Number(x.trades)||0,close:Number(x.close)||0,candleTime:Number(x.candleOpenTime)||0}}).filter(Boolean);
 try{const cs=await req('https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids='+IDS);cs.forEach(x=>{caps[x.symbol.toUpperCase()]=+x.market_cap||0;coinImages[x.symbol.toUpperCase()]=x.image||''})}catch(e){}
 if(!data.length)throw Error('No valid flow rows');render();
-$('#flowStatus').textContent+(snapshot.symbolsReturned||data.length)+' / '+(snapshot.symbolsRequested||A.length)+' کوین · کندل بسته‌شده';
+$('#flowStatus').textContent=(snapshot.symbolsReturned||data.length)+' / '+(snapshot.symbolsRequested||A.length)+' کوین · کندل بسته‌شده';
 $('#flowUpdated').textContent='زمان کندل: '+new Date(Math.max(...data.map(x=>x.candleTime))).toLocaleString('fa-IR');
 }catch(e){$('#flowStatus').textContent='خطا در دریافت جریان';$('#flowMap').innerHTML='<div class="crypto-empty">داده جریان دریافت نشد: '+String(e.message||e)+'</div>'}finally{busy=false}}
 function agg(name,items){let g={name,items,buy:0,sell:0,volume:0,cap:0,momentum:0};items.forEach(d=>{g.buy+=d.buy;g.sell+=d.sell;g.volume+=d.volume;g.cap+=caps[d.ticker]||0;g.momentum+=d.momentum});g.net=g.buy-g.sell;return g}
