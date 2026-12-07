@@ -31,3 +31,9 @@
 .fx-watch-item{cursor:pointer}
 .fx-watch-item:hover{border-color:#ffffff45}
 @media(max-width:720px){.fx-gold-heading{align-items:flex-start;flex-direction:column}.fx-chart-modal{padding:0}.fx-chart-card{width:100%;height:100dvh;max-height:100dvh;border-radius:0;padding:12px}.fx-chart-header h2{font-size:16px}.fx-chart-tools-note{font-size:9px}.fx-advanced-chart{min-height:0}}
+
+/* Internal gold spotlight CTA and responsive embedded calendar */
+.fx-gold-inline{min-height:112px;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:20px;border-radius:15px;background:radial-gradient(circle at 15% 50%,#ffffff13,transparent 45%),linear-gradient(120deg,#ffffff0b,#ffffff03)}
+.fx-gold-inline>div{display:grid;gap:7px}.fx-gold-inline b{font:600 19px 'Manrope',sans-serif;color:#eee;direction:ltr;text-align:right}.fx-gold-inline span{font-size:11px;color:#bbb}.fx-gold-inline small{font-size:9px;color:#777}.fx-gold-inline button{border:1px solid #ffffff2a;border-radius:12px;padding:11px 16px;background:linear-gradient(135deg,#eee,#aaa);color:#111;font:600 10px var(--fa);cursor:pointer;white-space:nowrap}
+.fx-economic-widget{width:100%;min-height:560px;border-radius:14px;overflow:hidden}.fx-economic-widget .tradingview-widget-container__widget{width:100%;min-height:560px}.fx-live-news-list:has(.fx-economic-widget){min-height:560px}
+@media(max-width:720px){.fx-gold-inline{align-items:flex-start;flex-direction:column}.fx-gold-inline button{width:100%}.fx-economic-widget{min-height:600px}.fx-economic-widget .tradingview-widget-container__widget{min-height:600px}}
