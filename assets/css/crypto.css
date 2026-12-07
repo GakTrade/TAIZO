@@ -78,3 +78,16 @@
 .flow-node{border:0;background:transparent;padding:0}.flow-node .flow-icon{font-size:12px}
 .flow-detail-row{cursor:pointer;transition:.18s}.flow-detail-row:hover{background:#ffffff0b}
 @media(max-width:720px){.flow-group-switch{display:flex}.flow-category-picker{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin}.flow-category-picker button{white-space:nowrap;flex:0 0 auto}.flow-map-foot{flex-direction:column}}
+
+/* Transparent token marks: keep the directional arrows visible */
+.flow-node .flow-icon{width:48px;height:48px;display:flex;align-items:center;justify-content:center;gap:0;overflow:visible;border:0!important;border-radius:50%;background:transparent!important;box-shadow:none!important;padding:0;position:relative}
+.flow-node .flow-icon img{width:42px;height:42px;object-fit:contain;display:block;border-radius:50%;background:transparent;filter:drop-shadow(0 2px 6px #000b);transition:transform .2s}
+.flow-node.in .flow-icon img{filter:drop-shadow(0 0 7px #58d99688)}
+.flow-node.out .flow-icon img{filter:drop-shadow(0 0 7px #ef718988)}
+.flow-node .flow-icon-stack img{width:31px;height:31px;position:absolute;top:8px;left:8px}
+.flow-node .flow-icon-stack img:nth-child(2){transform:translate(13px,-7px) scale(.82)}
+.flow-node .flow-icon-stack img:nth-child(3){transform:translate(-12px,-7px) scale(.82)}
+.flow-node:hover .flow-icon img{transform:scale(1.12)}
+.flow-node:hover .flow-icon-stack img:nth-child(2){transform:translate(13px,-7px) scale(.92)}
+.flow-node:hover .flow-icon-stack img:nth-child(3){transform:translate(-12px,-7px) scale(.92)}
+.flow-node b{margin-top:2px}
