@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#090909"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/img/taizo-mark.svg">
 <title>TAIZO — Forex Trading Terminal</title>
-<link rel="stylesheet" href="assets/css/workspace.css"><link rel="stylesheet" href="assets/css/dialogs.css"><link rel="stylesheet" href="assets/css/mobile-dock.css"><link rel="stylesheet" href="assets/css/sidebar-ios.css"><link rel="stylesheet" href="assets/css/forex.css">
+<link rel="stylesheet" href="assets/css/workspace.css"><link rel="stylesheet" href="assets/css/dialogs.css"><link rel="stylesheet" href="assets/css/mobile-dock.css"><link rel="stylesheet" href="assets/css/sidebar-ios.css"><link rel="stylesheet" href="assets/css/forex.css"><link rel="stylesheet" href="assets/css/forex-news.css">
 </head>
 <body data-page="forex"><div class="ambient forex-ambient"></div><div class="layout">
 <aside class="sidebar glass" id="sidebar"><a class="brand" href="dashboard.html"><img src="assets/img/taizo-mark.svg" alt=""><span>TAIZO</span><small>PERSONAL OS</small></a><div class="side-label">WORKSPACE</div>
@@ -55,6 +55,25 @@
 </section>
 <section class="fx-view" data-fx-view="news">
 <div class="fx-view-head"><div><span class="eyebrow">NEWSROOM / RESEARCH DESK</span><h2>اخبار و منابع تحلیلی</h2><p>دسترسی سریع به منابع معتبر و ثبت برداشت معاملاتی از خبرها.</p></div><button class="fx-primary" id="fxAddNews">＋ ثبت یادداشت خبری</button></div>
+<div class="fx-news-dashboard">
+<article class="fx-card fx-clock-panel">
+  <div class="fx-section-head"><div><span class="eyebrow">GLOBAL MARKET HOURS</span><h2>ساعت بازارهای جهانی</h2></div><span class="fx-pill" id="fxClockZone">LOCAL TIME</span></div>
+  <div class="fx-local-clock"><strong id="fxLocalClock">--:--:--</strong><span id="fxLocalDate">در حال دریافت زمان…</span></div>
+  <div class="fx-session-grid" id="fxSessionGrid">
+    <div class="fx-session-card"><b>سیدنی</b><strong>--:--:--</strong><small>در حال بارگذاری</small></div>
+    <div class="fx-session-card"><b>توکیو</b><strong>--:--:--</strong><small>در حال بارگذاری</small></div>
+    <div class="fx-session-card"><b>لندن</b><strong>--:--:--</strong><small>در حال بارگذاری</small></div>
+    <div class="fx-session-card"><b>نیویورک</b><strong>--:--:--</strong><small>در حال بارگذاری</small></div>
+  </div>
+  <p class="fx-news-footnote">ساعت‌ها با منطقه زمانی واقعی هر شهر و تغییر ساعت تابستانی محاسبه می‌شوند.</p>
+</article>
+<article class="fx-card fx-live-news-panel">
+  <div class="fx-section-head"><div><span class="eyebrow">LIVE MACRO WATCH</span><h2>خبرهای مهم و پرریسک</h2></div><button class="fx-secondary" id="fxNewsRefresh">↻ بروزرسانی</button></div>
+  <div class="fx-news-feed-meta"><span id="fxNewsFeedStatus">در حال دریافت تقویم اقتصادی…</span><a href="https://www.forexfactory.com/calendar" target="_blank" rel="noopener">مشاهده تقویم کامل ↗</a></div>
+  <div id="fxLiveNewsList" class="fx-live-news-list"><div class="fx-empty">در حال دریافت رویدادهای مهم…</div></div>
+  <p class="fx-news-footnote">منبع: فید هفتگی Forex Factory. رویدادها بر اساس ساعت محلی دستگاه نمایش داده می‌شوند؛ زمان و اهمیت را پیش از معامله با منبع اصلی تطبیق بده.</p>
+</article>
+</div>
 <div class="fx-news-grid"><a class="fx-card fx-news-link" href="https://www.forexfactory.com/calendar" target="_blank" rel="noopener"><span>ECONOMIC CALENDAR</span><b>Forex Factory</b><small>تقویم و زمان‌بندی رویدادهای اقتصادی ↗</small></a><a class="fx-card fx-news-link" href="https://www.reuters.com/markets/currencies/" target="_blank" rel="noopener"><span>GLOBAL MARKETS</span><b>Reuters — Currencies</b><small>اخبار بازار ارز و اقتصاد جهانی ↗</small></a><a class="fx-card fx-news-link" href="https://www.investing.com/currencies/" target="_blank" rel="noopener"><span>FX MARKET DATA</span><b>Investing.com</b><small>نمای بازار ارز و تحلیل‌ها ↗</small></a><a class="fx-card fx-news-link" href="https://www.dailyfx.com/" target="_blank" rel="noopener"><span>FX RESEARCH</span><b>DailyFX</b><small>تحلیل تکنیکال و بنیادی فارکس ↗</small></a></div>
 <article class="fx-card fx-wide"><div class="fx-section-head"><h2>دفتر ثبت خبر و تأثیر بازار</h2><span class="fx-pill">NEWS JOURNAL</span></div><div id="fxNewsRows" class="fx-news-notes"></div></article>
 </section>
@@ -68,5 +87,5 @@
 <nav class="mobile-dock glass" aria-label="ناوبری اصلی موبایل"><a href="dashboard.html" class="dock-link"><span class="dock-icon">⌂</span><small>خانه</small></a><a href="finance.html" class="dock-link"><span class="dock-icon">◈</span><small>مالی</small></a><a href="tasks.html" class="dock-link"><span class="dock-icon">☷</span><small>وظایف</small></a><a href="crypto.html" class="dock-link"><span class="dock-icon">₿</span><small>کریپتو</small></a><a href="forex.html" class="dock-link active"><span class="dock-icon">⇄</span><small>فارکس</small></a><a href="defi.html" class="dock-link"><span class="dock-icon">◉</span><small>دیفای</small></a><a href="wallet.html" class="dock-link wallet-link"><span class="dock-icon wallet-glass-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 9h18M15 14h2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="7" cy="7" r="1" fill="currentColor"/></svg></span><small>ولت</small></a><a href="shop.html" class="dock-link shop-dock-link"><span class="dock-icon shop-globe-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18M5.2 6.5h13.6M5.2 17.5h13.6" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/></svg></span><small>شاپ</small></a></nav>
 <div class="fx-modal" id="fxModal" aria-hidden="true"><div class="fx-modal-backdrop" data-fx-close></div><section class="fx-modal-card"><button class="fx-modal-close" data-fx-close>×</button><div class="eyebrow">TAIZO / FOREX WORKSPACE</div><h2 id="fxModalTitle">ثبت اطلاعات</h2><form id="fxModalForm" class="fx-modal-form"></form></section></div><div class="toast" id="toast"></div>
 <script src="assets/js/dialogs.js" defer></script><script src="assets/js/pwa.js" defer></script><script src="assets/js/workspace.js" defer></script>
-<script src="assets/js/forex-core.js" defer></script><script src="assets/js/forex-journal.js" defer></script><script src="assets/js/forex-risk.js" defer></script><script src="assets/js/forex-market.js" defer></script><script src="assets/js/forex-calendar.js" defer></script>
+<script src="assets/js/forex-core.js" defer></script><script src="assets/js/forex-journal.js" defer></script><script src="assets/js/forex-risk.js" defer></script><script src="assets/js/forex-market.js" defer></script><script src="assets/js/forex-calendar.js" defer></script><script src="assets/js/forex-news.js" defer></script>
 </body></html>
