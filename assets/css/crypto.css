@@ -65,3 +65,16 @@
 .flow-node-tip{position:absolute;z-index:8;bottom:12px;left:50%;transform:translateX(-50%);padding:8px 13px;border-radius:20px;background:#222230;color:#bbb;font-size:10px;white-space:nowrap}
 @media(max-width:720px){.flow-mode-switch button,.flow-time-switch button,.flow-metric-switch button{min-width:0;padding:9px 13px;font-size:10px}.flow-time-switch{width:100%;justify-content:space-around}.flow-time-switch button{flex:1;padding:9px 5px}.flow-summary{width:100%}.flow-map-shell{padding:13px 8px}.flow-map-head{align-items:flex-start;flex-direction:column}.flow-detail-grid{grid-template-columns:1fr}.flow-center{gap:7px}.flow-center strong{font-size:16px}.flow-center span{font-size:9px}}
 \n.flow-group-switch{display:none;align-items:center;gap:7px}.flow-group-switch button{border:1px solid #ffffff17;background:#ffffff06;color:#aaa;border-radius:20px;padding:8px 14px;font-size:10px;cursor:pointer}.flow-group-switch button.active{background:#24233d;color:#fff;border-color:#716aff}@media(max-width:720px){.flow-group-switch{width:100%;justify-content:center}.flow-group-switch button{flex:1}}
+/* iOS-inspired interactive liquidity flow */
+.flow-group-switch{display:flex;align-items:center;justify-content:center;gap:6px}
+.flow-summary>button{font-family:inherit;text-align:right;cursor:pointer;transition:.22s;min-width:0}
+.flow-summary>button:hover,.flow-summary>button.active{transform:translateY(-2px);border-color:#ffffff30;box-shadow:0 0 0 1px #ffffff10,0 12px 30px #0006}
+.flow-summary>button.flow-total-in{color:#5ddd9b}.flow-summary>button.flow-total-out{color:#ef7189}
+.flow-summary>button small,.flow-summary>button strong,.flow-summary>button span{display:block}.flow-summary>button small{color:inherit}
+.flow-category-picker{display:flex;flex-wrap:wrap;gap:8px;padding:0 8px 14px}
+.flow-category-picker button{border:1px solid #ffffff16;background:#ffffff07;color:#aaa;border-radius:22px;padding:8px 13px;font:600 10px Manrope,sans-serif;cursor:pointer;transition:.2s}
+.flow-category-picker button.active{background:#24233d;border-color:#8179ff;color:#fff;box-shadow:0 0 18px #8179ff20}
+.flow-map-foot{display:flex;justify-content:space-between;gap:10px;padding:10px 8px 0;color:#888;font-size:10px}
+.flow-node{border:0;background:transparent;padding:0}.flow-node .flow-icon{font-size:12px}
+.flow-detail-row{cursor:pointer;transition:.18s}.flow-detail-row:hover{background:#ffffff0b}
+@media(max-width:720px){.flow-group-switch{display:flex}.flow-category-picker{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin}.flow-category-picker button{white-space:nowrap;flex:0 0 auto}.flow-map-foot{flex-direction:column}}
