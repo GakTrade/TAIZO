@@ -1,0 +1,12 @@
+(()=>{'use strict';
+const $=s=>document.querySelector(s);let active='BTCUSDT';
+const normalize=s=>String(s||'BTCUSDT').toUpperCase().replace('/','').replace(/\s/g,'');
+const tvSymbol=s=>{s=normalize(s);if(!s.endsWith('USDT'))s+='USDT';return 'BINANCE:'+s};
+function render(symbol,interval){const host=$('#cryptoAdvancedChart');host.innerHTML='';const wrap=document.createElement('div');wrap.className='tradingview-widget-container';const target=document.createElement('div');target.className='tradingview-widget-container__widget';wrap.append(target);const script=document.createElement('script');script.async=true;script.src='https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js';script.text=JSON.stringify({autosize:true,symbol:tvSymbol(symbol),interval,timezone:'Etc/UTC',theme:'dark',style:'1',locale:'en',withdateranges:true,hide_side_toolbar:false,allow_symbol_change:true,save_image:true,details:true,hotlist:true,calendar:true,studies:['STD;RSI','STD;MACD','STD;Bollinger_Bands'],support_host:'https://www.tradingview.com'});wrap.append(script);host.append(wrap)}
+function open(symbol){active=normalize(symbol);if(!active.endsWith('USDT'))active+='USDT';const modal=$('#cryptoChartModal');if(!modal)return;$('#cryptoChartTitle').textContent=active.replace('USDT',' / USDT');$('#cryptoChartSubtitle').textContent='Advanced chart · Binance spot · ابزارهای تحلیل تکنیکال';modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';requestAnimationFrame(()=>render(active,$('#cryptoChartInterval').value))}
+function close(){const modal=$('#cryptoChartModal');if(!modal)return;modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.style.overflow=''}
+document.addEventListener('click',e=>{const row=e.target.closest('#marketRows tr[data-crypto-symbol]');if(row&&!e.target.closest('button')){open(row.dataset.cryptoSymbol);return}const button=e.target.closest('[data-crypto-open-chart]');if(button){e.preventDefault();open(button.dataset.cryptoOpenChart)}if(e.target.closest('[data-crypto-chart-close]'))close()});
+$('#cryptoChartInterval')?.addEventListener('change',()=>{if($('#cryptoChartModal')?.classList.contains('open'))render(active,$('#cryptoChartInterval').value)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+window.TAIZOCryptoChart={open,close};
+})();
