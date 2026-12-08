@@ -201,3 +201,6 @@
 .flow-detail-row:hover{background:#ffffff0b;border-color:#ffffff25}
 .flow-detail-row:focus-visible,.flow-token:focus-visible{outline:2px solid #e8e8eb;outline-offset:3px}
 @media(max-width:650px){.flow-group-switch{gap:7px!important}.flow-group-switch button{padding:8px 13px!important}}
+
+/* Leverage-aware risk outputs */
+#riskLeverage{font-weight:750;letter-spacing:.2px} .risk-result-grid>div{min-width:0} #riskMargin{color:#d8d8dc} #riskBuyingPower{color:#aeb0b5} #riskLeverageOut{color:#f1f1f2}
