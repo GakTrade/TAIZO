@@ -239,3 +239,10 @@
 @media(min-width:1200px){.crypto-modal.journal-modal{width:min(1040px,calc(100vw - 100px));max-width:1040px;padding:38px 44px}.crypto-modal.journal-modal .crypto-modal-fields{gap:19px 24px}}
 @media(max-width:760px){.crypto-modal.journal-modal{width:100%;max-width:100%;max-height:90vh}}
 \n/* Full ANALIZ journal controls */\n.journal-head-actions{display:flex;gap:9px;flex-wrap:wrap}.journal-toolbar{display:grid;grid-template-columns:minmax(220px,1fr) 170px 150px;gap:9px;margin:0 0 14px}.journal-toolbar input,.journal-toolbar select{width:100%;min-height:43px}.journal-toolbar .crypto-input{padding:10px 13px;border-radius:13px;border:1px solid #ffffff1b;background:#ffffff08;color:#eee}.journal-toolbar .crypto-select{min-height:43px}.journal-modal .crypto-modal-fields label:has(textarea){grid-column:1/-1}.journal-modal .crypto-modal-fields label{min-width:0}.journal-modal .crypto-modal-fields input[type=url]{direction:ltr;text-align:left}.journal-modal .crypto-modal-fields select{color:#eee}.journal-modal .crypto-modal-fields option{color:#111}.journal-modal .crypto-modal-fields input[type=number]{direction:ltr;text-align:left}@media(max-width:650px){.journal-head-actions{width:100%}.journal-head-actions button{flex:1}.journal-toolbar{grid-template-columns:1fr 1fr}.journal-toolbar input{grid-column:1/-1}}\n
+/* Horizontal navigation for the full 500-asset liquidity map */
+.flow-map-scroll{width:100%;max-width:100%;overflow-x:auto!important;overflow-y:hidden!important;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:#777 transparent;touch-action:pan-x pan-y;}
+.flow-canvas{width:max-content!important;min-width:100%!important;overflow:visible!important;}
+.flow-lane{width:max-content;min-width:100%;}
+.flow-nodes{width:max-content;min-width:100%;justify-content:flex-start!important;gap:12px!important;}
+.flow-token{flex:0 0 76px!important;max-width:76px!important;min-width:76px!important;}
+.flow-usdt-rail{position:sticky;left:0;width:100%;min-width:760px;}
