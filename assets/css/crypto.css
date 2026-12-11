@@ -204,3 +204,20 @@
 
 /* Leverage-aware risk outputs */
 #riskLeverage{font-weight:750;letter-spacing:.2px} .risk-result-grid>div{min-width:0} #riskMargin{color:#d8d8dc} #riskBuyingPower{color:#aeb0b5} #riskLeverageOut{color:#f1f1f2}
+
+/* iOS 28 inspired Trading Journal Studio */
+.journal-analysis{margin:14px 0 18px;padding:clamp(17px,2.5vw,26px);border:1px solid #ffffff1c;background:linear-gradient(145deg,rgba(38,38,43,.86),rgba(17,17,20,.96));backdrop-filter:blur(28px) saturate(155%);-webkit-backdrop-filter:blur(28px) saturate(155%);box-shadow:inset 0 1px #ffffff17,0 18px 48px #0005}
+.journal-analysis-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:18px}
+.journal-analysis-grid>div{min-width:0;display:grid;gap:7px;padding:16px 15px;border-radius:19px;border:1px solid #ffffff13;background:linear-gradient(145deg,#ffffff0b,#ffffff03);box-shadow:inset 0 1px #ffffff0b}
+.journal-analysis-grid small{font-size:10px;color:#aaa;letter-spacing:.5px}.journal-analysis-grid b{font:800 clamp(18px,2vw,25px) Manrope,sans-serif;color:#f3f3f4;direction:ltr;text-align:right;overflow-wrap:anywhere}.journal-analysis-grid em{font-style:normal;font-size:9px;color:#777}
+.journal-analysis-sub,.journal-break-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}.journal-analysis-sub>div,.journal-break-grid>div{padding:17px;border:1px solid #ffffff13;border-radius:19px;background:#ffffff05}
+.journal-analysis h3{font-size:12px;margin:0 0 12px;color:#e8e8eb}
+.journal-mini-stats{display:flex;flex-wrap:wrap;gap:8px}.journal-mini-stats span{display:flex;align-items:center;gap:8px;padding:9px 11px;border-radius:12px;background:#ffffff08;color:#999;font-size:10px}.journal-mini-stats b{color:#eee;font:700 12px Manrope,sans-serif}
+.journal-break-list{display:grid;gap:7px}.journal-break-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:10px;padding:10px 11px;border-radius:12px;background:#ffffff06;font-size:10px;color:#aaa}.journal-break-row b{font:600 9px Manrope,sans-serif;color:#888}.journal-break-row strong{font:700 9px Manrope,sans-serif;white-space:nowrap}
+.journal-analysis-foot{margin-top:14px;padding:12px 14px;border-radius:13px;background:#ffffff06;color:#85858d;font-size:10px;line-height:1.9}
+.journal-date-control{display:grid;grid-template-columns:minmax(0,1fr) 34px;gap:7px;align-items:stretch}.journal-time-arrows{display:grid;gap:4px}.journal-time-arrows button{border:1px solid #ffffff1b;border-radius:9px;background:#ffffff0a;color:#ddd;font-size:10px;cursor:pointer}.journal-jalali-hint{display:block;margin-top:7px;color:#b8b8c0;font-size:10px}
+.crypto-modal-fields label:has(.journal-date-control){grid-column:1/-1}
+.crypto-modal-fields select{min-height:44px}
+.crypto-modal-fields select:focus,.crypto-modal-fields input:focus,.crypto-modal-fields textarea:focus{border-color:#ffffff65;box-shadow:0 0 0 3px #ffffff0b}
+@media(max-width:850px){.journal-analysis-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.journal-analysis{padding:14px}.journal-analysis-grid{gap:7px}.journal-analysis-grid>div{padding:12px;border-radius:15px}.journal-analysis-sub,.journal-break-grid{grid-template-columns:1fr}.journal-break-row{grid-template-columns:1fr auto}.journal-break-row strong{grid-column:1/-1}.crypto-modal-fields label:has(.journal-date-control){grid-column:auto}}
