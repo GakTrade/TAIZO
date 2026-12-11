@@ -246,3 +246,22 @@
 .flow-nodes{width:max-content;min-width:100%;justify-content:flex-start!important;gap:12px!important;}
 .flow-token{flex:0 0 76px!important;max-width:76px!important;min-width:76px!important;}
 .flow-usdt-rail{position:sticky;left:0;width:100%;min-width:760px;}
+
+/* Compact scrollable top-flows panel: keep long 500-coin lists inside their card */
+.flow-detail-list{
+  max-height:360px;
+  overflow-y:auto;
+  overflow-x:hidden;
+  overscroll-behavior:contain;
+  scrollbar-width:thin;
+  scrollbar-color:#666 transparent;
+  padding:2px 5px 2px 0;
+  align-content:start;
+}
+.flow-detail-list::-webkit-scrollbar{width:6px}
+.flow-detail-list::-webkit-scrollbar-track{background:#ffffff08;border-radius:8px}
+.flow-detail-list::-webkit-scrollbar-thumb{background:#777;border-radius:8px}
+.flow-detail-list .flow-detail-row{min-width:0}
+@media(max-width:650px){
+  .flow-detail-list{max-height:300px;padding-right:3px}
+}
